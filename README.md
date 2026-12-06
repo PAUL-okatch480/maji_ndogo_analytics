@@ -1,5 +1,4 @@
 # Maji Ndogo Analytics Portfolio 
-Background and Problem
 
 The fictional agriculture ministry faced challenges in managing and monitoring farm operations across multiple fields. Agricultural data such as harvest records, crop information, revenue, expenses, and machinery status existed, but it was difficult to organize, track, and use effectively for decision-making. As a result, managers had limited visibility into farm performance, operational efficiency, and resource utilization.
 
@@ -13,7 +12,7 @@ This table tracks the status of each analytical module. Completed work is marked
 
 | Module | Status | Primary Deliverable |
 | :--- | :--- | :--- |
-| [Python Foundations](1_python_foundations/) | 🔴 Planned | Case Study |
+| [Python Foundations](1_python_foundations/) | 🟢 Active | Case Study |
 | [OOP & Analysis](2_oop_and_analysis/) | 🔴 Planned | Engineering Report |
 | [Statistical Audit](3_statistical_audit/) | 🔴 Planned | Findings Report |
 | [Regression Modeling](4_regression_modeling/) | 🔴 Planned | Model Card & Dev Log |
